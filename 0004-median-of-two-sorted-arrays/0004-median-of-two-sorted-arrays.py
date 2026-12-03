@@ -3,21 +3,20 @@ class Solution:
         if len(nums1) > len(nums2):
             nums1, nums2 = nums2, nums1
         m, n = len(nums1), len(nums2)
-        mid = (m + n + 1) // 2
-        l, r = 0, m
-        while l <= r:
-            i = (l + r) // 2
-            j = mid - i
-            a = nums1[i - 1] if i > 0 else float('-inf')
-            b = nums1[i] if i < m else float('inf')
-            c = nums2[j - 1] if j > 0 else float('-inf')
-            d = nums2[j] if j < n else float('inf')
-
-            if a <= d and c <= b:
-                if (m + n) % 2:
-                    return max(a, c)
-                return (max(a, c) + min(b, d)) / 2
-            elif a > d:
-                r = i - 1
+        half = (m + n + 1) // 2
+        lo, hi = 0, m
+        while lo <= hi:
+            i = (lo + hi) // 2
+            j = half - i
+            a_left = nums1[i - 1] if i > 0 else float('-inf')
+            a_right = nums1[i] if i < m else float("inf")
+            b_left = nums2[j - 1] if j > 0 else float("-inf")
+            b_right = nums2[j] if j < n else float('inf')
+            if a_left <= b_right and b_left <= a_right:
+                if (m + n) % 2 == 1:
+                    return max(a_left, b_left)
+                return (max(a_left, b_left) + min(a_right, b_right)) / 2
+            elif a_left > b_right:
+                hi = i - 1
             else:
-                l = i + 1
+                lo = i + 1
