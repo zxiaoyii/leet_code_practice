@@ -9,7 +9,4 @@ class Solution:
                 l += 1
             window.add(c)
             res = max(res, r - l + 1)
-
         return res
-
-
