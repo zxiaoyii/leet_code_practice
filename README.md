@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0056-merge-intervals](https://github.com/zxiaoyii/leet_code_practice/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/zxiaoyii/leet_code_practice/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/zxiaoyii/leet_code_practice/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/zxiaoyii/leet_code_practice/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/zxiaoyii/leet_code_practice/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/zxiaoyii/leet_code_practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/zxiaoyii/leet_code_practice/tree/master/0090-subsets-ii) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/zxiaoyii/leet_code_practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/zxiaoyii/leet_code_practice/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/zxiaoyii/leet_code_practice/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/zxiaoyii/leet_code_practice/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/zxiaoyii/leet_code_practice/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/zxiaoyii/leet_code_practice/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/zxiaoyii/leet_code_practice/tree/master/0141-linked-list-cycle) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0016-3sum-closest](https://github.com/zxiaoyii/leet_code_practice/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/zxiaoyii/leet_code_practice/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/zxiaoyii/leet_code_practice/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/zxiaoyii/leet_code_practice/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/zxiaoyii/leet_code_practice/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/zxiaoyii/leet_code_practice/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/zxiaoyii/leet_code_practice/tree/master/0215-kth-largest-element-in-an-array) |
@@ -711,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/zxiaoyii/leet_code_practice/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/zxiaoyii/leet_code_practice/tree/master/0075-sort-colors) |
 | [0252-meeting-rooms](https://github.com/zxiaoyii/leet_code_practice/tree/master/0252-meeting-rooms) |
 ## Directed Acyclic Graph
 |  |
@@ -777,4 +781,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/zxiaoyii/leet_code_practice/tree/master/0973-k-closest-points-to-origin) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/zxiaoyii/leet_code_practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
