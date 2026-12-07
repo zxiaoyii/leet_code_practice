@@ -712,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/zxiaoyii/leet_code_practice/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/zxiaoyii/leet_code_practice/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/zxiaoyii/leet_code_practice/tree/master/0032-longest-valid-parentheses) |
 ## Tournament Sort
 |  |
