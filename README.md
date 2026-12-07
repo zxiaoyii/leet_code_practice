@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0269-alien-dictionary](https://github.com/zxiaoyii/leet_code_practice/tree/master/0269-alien-dictionary) |
 | [0271-encode-and-decode-strings](https://github.com/zxiaoyii/leet_code_practice/tree/master/0271-encode-and-decode-strings) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/zxiaoyii/leet_code_practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/zxiaoyii/leet_code_practice/tree/master/0301-remove-invalid-parentheses) |
 | [0332-reconstruct-itinerary](https://github.com/zxiaoyii/leet_code_practice/tree/master/0332-reconstruct-itinerary) |
 | [0340-longest-substring-with-at-most-k-distinct-characters](https://github.com/zxiaoyii/leet_code_practice/tree/master/0340-longest-substring-with-at-most-k-distinct-characters) |
 | [0399-evaluate-division](https://github.com/zxiaoyii/leet_code_practice/tree/master/0399-evaluate-division) |
@@ -539,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0269-alien-dictionary](https://github.com/zxiaoyii/leet_code_practice/tree/master/0269-alien-dictionary) |
 | [0286-walls-and-gates](https://github.com/zxiaoyii/leet_code_practice/tree/master/0286-walls-and-gates) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/zxiaoyii/leet_code_practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0301-remove-invalid-parentheses](https://github.com/zxiaoyii/leet_code_practice/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/zxiaoyii/leet_code_practice/tree/master/0322-coin-change) |
 | [0323-number-of-connected-components-in-an-undirected-graph](https://github.com/zxiaoyii/leet_code_practice/tree/master/0323-number-of-connected-components-in-an-undirected-graph) |
 | [0399-evaluate-division](https://github.com/zxiaoyii/leet_code_practice/tree/master/0399-evaluate-division) |
@@ -611,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0079-word-search](https://github.com/zxiaoyii/leet_code_practice/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/zxiaoyii/leet_code_practice/tree/master/0090-subsets-ii) |
 | [0212-word-search-ii](https://github.com/zxiaoyii/leet_code_practice/tree/master/0212-word-search-ii) |
+| [0301-remove-invalid-parentheses](https://github.com/zxiaoyii/leet_code_practice/tree/master/0301-remove-invalid-parentheses) |
 ## String Matching
 |  |
 | ------- |
