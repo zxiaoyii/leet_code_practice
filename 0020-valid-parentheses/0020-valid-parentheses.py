@@ -10,4 +10,5 @@ class Solution:
                     return False
                 if stack.pop() != dic[c]:
                     return False
-        return not stack
+        return not stack 
+    
