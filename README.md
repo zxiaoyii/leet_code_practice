@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0417-pacific-atlantic-water-flow](https://github.com/zxiaoyii/leet_code_practice/tree/master/0417-pacific-atlantic-water-flow) |
 | [0435-non-overlapping-intervals](https://github.com/zxiaoyii/leet_code_practice/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/zxiaoyii/leet_code_practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0494-target-sum](https://github.com/zxiaoyii/leet_code_practice/tree/master/0494-target-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/zxiaoyii/leet_code_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/zxiaoyii/leet_code_practice/tree/master/0621-task-scheduler) |
 | [0694-number-of-distinct-islands](https://github.com/zxiaoyii/leet_code_practice/tree/master/0694-number-of-distinct-islands) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0322-coin-change](https://github.com/zxiaoyii/leet_code_practice/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/zxiaoyii/leet_code_practice/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/zxiaoyii/leet_code_practice/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/zxiaoyii/leet_code_practice/tree/master/0494-target-sum) |
 | [0647-palindromic-substrings](https://github.com/zxiaoyii/leet_code_practice/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/zxiaoyii/leet_code_practice/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/zxiaoyii/leet_code_practice/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -634,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0090-subsets-ii](https://github.com/zxiaoyii/leet_code_practice/tree/master/0090-subsets-ii) |
 | [0212-word-search-ii](https://github.com/zxiaoyii/leet_code_practice/tree/master/0212-word-search-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/zxiaoyii/leet_code_practice/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/zxiaoyii/leet_code_practice/tree/master/0494-target-sum) |
 ## String Matching
 |  |
 | ------- |
@@ -792,6 +795,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0279-perfect-squares](https://github.com/zxiaoyii/leet_code_practice/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/zxiaoyii/leet_code_practice/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/zxiaoyii/leet_code_practice/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/zxiaoyii/leet_code_practice/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -838,4 +842,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/zxiaoyii/leet_code_practice/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/zxiaoyii/leet_code_practice/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
