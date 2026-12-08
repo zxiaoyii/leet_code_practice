@@ -292,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0198-house-robber](https://github.com/zxiaoyii/leet_code_practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/zxiaoyii/leet_code_practice/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/zxiaoyii/leet_code_practice/tree/master/0221-maximal-square) |
+| [0279-perfect-squares](https://github.com/zxiaoyii/leet_code_practice/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/zxiaoyii/leet_code_practice/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/zxiaoyii/leet_code_practice/tree/master/0435-non-overlapping-intervals) |
 | [0647-palindromic-substrings](https://github.com/zxiaoyii/leet_code_practice/tree/master/0647-palindromic-substrings) |
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0150-evaluate-reverse-polish-notation](https://github.com/zxiaoyii/leet_code_practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/zxiaoyii/leet_code_practice/tree/master/0189-rotate-array) |
 | [0227-basic-calculator-ii](https://github.com/zxiaoyii/leet_code_practice/tree/master/0227-basic-calculator-ii) |
+| [0279-perfect-squares](https://github.com/zxiaoyii/leet_code_practice/tree/master/0279-perfect-squares) |
 | [0973-k-closest-points-to-origin](https://github.com/zxiaoyii/leet_code_practice/tree/master/0973-k-closest-points-to-origin) |
 | [1352-product-of-the-last-k-numbers](https://github.com/zxiaoyii/leet_code_practice/tree/master/1352-product-of-the-last-k-numbers) |
 ## Bit Manipulation
@@ -546,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0226-invert-binary-tree](https://github.com/zxiaoyii/leet_code_practice/tree/master/0226-invert-binary-tree) |
 | [0261-graph-valid-tree](https://github.com/zxiaoyii/leet_code_practice/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/zxiaoyii/leet_code_practice/tree/master/0269-alien-dictionary) |
+| [0279-perfect-squares](https://github.com/zxiaoyii/leet_code_practice/tree/master/0279-perfect-squares) |
 | [0286-walls-and-gates](https://github.com/zxiaoyii/leet_code_practice/tree/master/0286-walls-and-gates) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/zxiaoyii/leet_code_practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/zxiaoyii/leet_code_practice/tree/master/0301-remove-invalid-parentheses) |
@@ -777,10 +780,12 @@ A collection of LeetCode questions to ace the coding interview!
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/zxiaoyii/leet_code_practice/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/zxiaoyii/leet_code_practice/tree/master/0322-coin-change) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/zxiaoyii/leet_code_practice/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/zxiaoyii/leet_code_practice/tree/master/0322-coin-change) |
 ## Binary Indexed Tree
 |  |
