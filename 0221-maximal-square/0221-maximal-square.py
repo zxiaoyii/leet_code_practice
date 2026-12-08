@@ -1,7 +1,5 @@
 class Solution:
     def maximalSquare(self, matrix: List[List[str]]) -> int:
-        if not matrix or not matrix[0]:
-            return 0
         m, n = len(matrix), len(matrix[0])
         dp = [[0] * (n + 1) for _ in range(m + 1)]   # 第 0 行、第 0 列恒为 0
         side = 0
